@@ -1,6 +1,31 @@
 
 ```css
 *{
+    .navegador-recetas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px;
+    background-color: #f5d6c6;
+    text-align: center;
+}
+
+.navegador-recetas h2 {
+    width: 100%;
+    color: #5c3020;
+}
+
+.navegador-recetas a {
+    color: #5c3020;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navegador-recetas a:hover {
+    color: #e754a6;
+}
     margin: 0;
     padding: 0;
     box-sizing: border-box;
